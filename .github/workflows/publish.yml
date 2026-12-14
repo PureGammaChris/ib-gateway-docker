@@ -37,6 +37,7 @@ concurrency:
 
 jobs:
   resolve:
+    if: github.repository == 'gnzsnz/ib-gateway-docker'
     name: Resolve release
     runs-on: ubuntu-latest
     outputs:

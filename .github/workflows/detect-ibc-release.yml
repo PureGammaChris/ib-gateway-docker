@@ -21,6 +21,7 @@ permissions:
 
 jobs:
   detect-release:
+    if: github.repository == 'gnzsnz/ib-gateway-docker'
     name: Detect Release
     runs-on: ubuntu-latest
     strategy:
